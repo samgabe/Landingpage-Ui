@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@layer utilities {
+  html {
+    scroll-behavior: smooth;
+  }
+}
